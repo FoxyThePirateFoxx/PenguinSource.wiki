@@ -1,0 +1,1 @@
+This function are the game handlers, if the function is empty, games**** wont**** work.
